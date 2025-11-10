@@ -1,0 +1,18 @@
+<h2>Mi Perfil</h2>
+ 
+@if (usuario) {
+  <p><strong>Nombre:</strong> {{ usuario.nombre }}</p>
+  <p><strong>Email:</strong> {{ usuario.email }}</p>
+  <p><strong>Username:</strong> {{ usuario.username }}</p>
+ 
+ <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" [routerLink]="['/editar-usuario', usuario.id]">Editar</button>
+  <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" (click)="logout()">Cerrar sesión</button>
+  
+  <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" [routerLink]="['/productos']">Ir a productos</button>
+} @else {
+  <p>No estás logueado.</p>
+}
+
+
+
+

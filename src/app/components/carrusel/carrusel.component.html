@@ -1,0 +1,123 @@
+
+<!-- Sección Hero con Carrusel -->
+<section class="relative w-full h-[60vh] md:h-[70vh] bg-gray-900">
+  <div id="default-carousel" class="relative w-full h-full" data-carousel="slide">
+    <!-- Carousel wrapper -->
+    <div class="relative h-full overflow-hidden rounded-lg">
+      <!-- Item 1 -->
+      <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+        <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367e?auto=format&fit=crop&w=1400&q=80" 
+             class="absolute block w-full h-full object-cover opacity-70" alt="Gaming setup">
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white bg-black bg-opacity-40">
+          <h2 class="text-3xl md:text-5xl font-extrabold drop-shadow-lg">Bienvenido a <span class="text-cyan-400">GameHub</span></h2>
+          <p class="mt-4 text-lg md:text-xl">Explora, Regístrate y Domina el Mundo Digital ⚔️</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+        <img src="https://images.unsplash.com/photo-1603484477859-abe6a73f9363?auto=format&fit=crop&w=1400&q=80" 
+             class="absolute block w-full h-full object-cover opacity-70" alt="VR">
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white bg-black bg-opacity-40">
+          <h2 class="text-3xl md:text-5xl font-extrabold drop-shadow-lg">Nuevos Productos 🚀</h2>
+          <p class="mt-4 text-lg md:text-xl">Descubre lo último en tecnología gamer</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+        <img src="https://images.unsplash.com/photo-1602407294553-6c8793a30cbb?auto=format&fit=crop&w=1400&q=80" 
+             class="absolute block w-full h-full object-cover opacity-70" alt="E-sports">
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white bg-black bg-opacity-40">
+          <h2 class="text-3xl md:text-5xl font-extrabold drop-shadow-lg">Únete a Nuestra Comunidad 🧠</h2>
+          <p class="mt-4 text-lg md:text-xl">Regístrate y accede a beneficios exclusivos</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carousel controls -->
+    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+      <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/30 group-hover:bg-black/50">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+        </svg>
+      </span>
+    </button>
+    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+      <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/30 group-hover:bg-black/50">
+        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+        </svg>
+      </span>
+    </button>
+  </div>
+</section>
+
+<!-- Sección de Tarjetas -->
+<section class="py-16 bg-gradient-to-b from-gray-900 to-gray-800">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center text-cyan-300 mb-12">Explora las Secciones</h2>
+    <div class="grid gap-8 md:grid-cols-3">
+      
+      <!-- Tarjeta 1 -->
+      <div class="bg-gray-800 border border-cyan-400 rounded-xl p-6 text-center shadow-lg hover:scale-105 transition">
+        <img src="https://cdn-icons-png.flaticon.com/128/1828/1828817.png" alt="Registro" class="mx-auto h-16 mb-4">
+        <h3 class="text-xl font-bold text-white mb-2">Registro</h3>
+        <p class="text-gray-400 mb-4">Crea tu cuenta para acceder a todas las funcionalidades exclusivas.</p>
+        <a routerLink="registro" class="inline-block bg-cyan-500 hover:bg-cyan-400 text-white font-semibold px-4 py-2 rounded-lg transition">Ir</a>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="bg-gray-800 border border-cyan-400 rounded-xl p-6 text-center shadow-lg hover:scale-105 transition">
+        <img src="https://cdn-icons-png.flaticon.com/128/3144/3144456.png" alt="Productos" class="mx-auto h-16 mb-4">
+        <h3 class="text-xl font-bold text-white mb-2">Productos</h3>
+        <p class="text-gray-400 mb-4">Descubre nuestra selección de artículos tecnológicos de última generación.</p>
+        <a routerLink="productos" class="inline-block bg-cyan-500 hover:bg-cyan-400 text-white font-semibold px-4 py-2 rounded-lg transition">Ver</a>
+      </div>
+
+      <!-- Tarjeta 3 -->
+      <div class="bg-gray-800 border border-cyan-400 rounded-xl p-6 text-center shadow-lg hover:scale-105 transition">
+        <img src="https://cdn-icons-png.flaticon.com/128/1828/1828490.png" alt="Login" class="mx-auto h-16 mb-4">
+        <h3 class="text-xl font-bold text-white mb-2">Login</h3>
+        <p class="text-gray-400 mb-4">Inicia sesión para acceder a tu perfil y gestionar tu cuenta.</p>
+        <a routerLink="login" class="inline-block bg-cyan-500 hover:bg-cyan-400 text-white font-semibold px-4 py-2 rounded-lg transition">Entrar</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Banner Intermedio -->
+<section class="bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-800 text-white text-center py-10 px-4">
+  <h2 class="text-2xl md:text-3xl font-extrabold mb-2">🎮 Evento Especial: Torneo Digital 2025</h2>
+  <p class="mb-4 text-lg">Regístrate antes del <span class="font-bold">15 de Octubre</span> y participa en el sorteo de accesorios gamer.</p>
+  <button class="bg-white text-blue-700 font-bold px-6 py-2 rounded-full hover:bg-gray-200 transition">Más información</button>
+</section>
+
+<!-- Sección Informativa -->
+<section class="py-16 bg-gray-900 text-gray-300">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-cyan-300 mb-8">¿Por qué elegirnos?</h2>
+    <div class="grid gap-8 md:grid-cols-3">
+      
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/128/1029/1029183.png" class="mx-auto mb-4 h-14">
+        <h3 class="text-xl text-white font-bold mb-2">Tecnología de Punta</h3>
+        <p>Ofrecemos lo más nuevo en hardware y software para jugadores exigentes.</p>
+      </div>
+
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/128/1828/1828884.png" class="mx-auto mb-4 h-14">
+        <h3 class="text-xl text-white font-bold mb-2">Soporte 24/7</h3>
+        <p>Estamos disponibles siempre para ayudarte con cualquier duda o problema.</p>
+      </div>
+
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/128/3062/3062634.png" class="mx-auto mb-4 h-14">
+        <h3 class="text-xl text-white font-bold mb-2">Comunidad Gamer</h3>
+        <p>Forma parte de una red activa de jugadores y eventos exclusivos.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
